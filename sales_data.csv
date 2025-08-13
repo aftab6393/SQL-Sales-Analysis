@@ -1,0 +1,11 @@
+OrderID,Date,Customer,Product,Category,Amount
+1,2025-01-05,John Doe,Laptop,Electronics,800
+2,2025-01-06,Jane Smith,Phone,Electronics,600
+3,2025-01-06,David Lee,Shirt,Clothing,40
+4,2025-01-07,Emma Watson,Shoes,Footwear,70
+5,2025-01-08,Michael Brown,Laptop,Electronics,900
+6,2025-01-09,Olivia White,Headphones,Electronics,120
+7,2025-01-10,Noah Davis,Jeans,Clothing,50
+8,2025-01-11,Ava Wilson,Shoes,Footwear,80
+9,2025-01-11,John Doe,Phone,Electronics,650
+10,2025-01-12,Emma Watson,Laptop,Electronics,850
